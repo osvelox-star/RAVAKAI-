@@ -1,0 +1,10 @@
+project_id = "tslxvpwrmtvwnypotltb"
+
+[functions.process-order]
+verify_jwt = false
+
+[functions.submit-to-qikink]
+verify_jwt = false
+
+[functions.submit-to-printful]
+verify_jwt = false
